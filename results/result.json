@@ -1,0 +1,17 @@
+{
+ "name": "wsl_pico",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the classifier-consistent loss",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.9072,
+ "chance": 0.9097,
+ "first10_loss": 5.44643,
+ "last10_loss": 4.04154,
+ "gpu_h": 0.168,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 07:46",
+ "notes": "PiCO (Wang et al. 2022): contrastive prototypes (embedding 64, momentum 0.99) + label disambiguation (pseudo-targets move towards the prototype class, phi 0.99) on candidate sets; Workshop: in-batch contrast (no queue); mean candidate set size 2.92, 4000 steps; seed 777"
+}
