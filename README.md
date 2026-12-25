@@ -20,6 +20,7 @@
 - Verdict: **fail** - not above the classifier-consistent loss
 - test top-1 (36 classes): **0.9072** (reference: 0.9097)
 - Training loss, first 10 % -> last 10 % of steps: 5.44643 -> 4.04154
+- Re-check with 10x training steps: **fail** - test top-1 (36 classes) = 0.9063 (reference 0.9101)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
